@@ -1,0 +1,122 @@
+
+.decision {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    max-width: none;
+    margin: 80px;
+    padding: 55px 60px;
+
+    background: var(--color-bg-card);
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.decision__a {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.decision__a h2 {
+    margin: 0 0 20px;
+    font-size: 32px;
+    line-height: 1.25;
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+}
+
+.decision__a p {
+    margin: 0 0 28px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--color-text-muted);
+}
+
+.decision__image {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.decision__image img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.4s ease;
+}
+
+.decision__image:hover img {
+    transform: scale(1.03);
+}
+@media (max-width: 1400px) {
+    .decision {
+        margin: 60px 40px;
+        padding: 40px;
+        gap: 35px;
+    }
+
+    .decision__a h2 {
+        font-size: 28px;
+    }
+
+    .decision__image img {
+        height: 380px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .decision {
+        gap: 25px;
+        padding: 35px;
+    }
+
+    .decision__a h2 {
+        font-size: 25px;
+    }
+
+    .decision__image img {
+        height: 330px;
+    }
+}
+
+@media (max-width: 768px) {
+    .decision {
+        grid-template-columns: 1fr;
+        margin: 30px 20px;
+        padding: 25px;
+        gap: 25px;
+    }
+
+    .decision__a h2 {
+        font-size: 25px;
+    }
+
+    .decision__image img {
+        height: 320px;
+    }
+}
+
+@media (max-width: 480px) {
+    .decision {
+        margin: 20px 15px;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .decision__a h2 {
+        font-size: 21px;
+    }
+
+    .decision__a p {
+        font-size: 14px;
+    }
+
+    .decision__image img {
+        height: 230px;
+    }
+}
